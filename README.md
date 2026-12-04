@@ -69,3 +69,46 @@ The primary goals are to:
 3. Develop a more complex random forest regression model.
 4. Compare the predictive performance of both models.
 5. Identify which property characteristics are most useful for predicting housing prices.
+
+## Project Structure
+
+data/: Contains the Ames housing dataset.
+notebooks/: Contains the data exploration and modeling notebooks.
+src/: Contains shared preprocessing code.
+requirements.txt: Lists the Python dependencies.
+
+Run the notebooks in this order:
+01_data_exploration.ipynb
+02_linear_regression.ipynb
+03_random_forest.ipynb
+
+## Dependencies
+
+The project uses Python and the following main libraries:
+pandas, numpy, matplotlib, seaborn, scikit-learn, jupyter
+Install dependencies with: pip install -r requirements.txt
+
+## Environment
+
+Python: 3.14.10
+Development environment: VS Code and Jupyter Notebook
+
+## Reproducibility
+
+Both modeling notebooks use the same 80/20 training/test split
+Random seed: 42
+Cross-validation: 5-fold
+
+The preprocessing steps are included inside each model pipeline to prevent data leakage.
+
+## Model Settings
+
+# Linear Regression
+
+Model: LinearRegression()
+Preprocessing: Shared preprocessing pipeline from src/preprocessing.py
+
+# Random Forest
+
+Model: RandomForestRegressor(random_state=42)
+Preprocessing: Shared preprocessing pipeline from src/preprocessing.py
